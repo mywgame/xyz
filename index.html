@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alok | Web Developer</title>
+
+    <link rel="stylesheet" href="style.css?v=10">
+
+    <meta name="theme-color" content="#0f0f0f">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+    <div class="navbar">
+        
+        
+
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<div class="menu-overlay" onclick="toggleMenu()"></div>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero">
+    <img src="grok.jpg" class="profile-pic" alt="Alok">
+    <h1>Hi, I'm Alok 👋</h1>
+    <h2>Beginner Web Developer</h2>
+    <p>I learn by building real projects using HTML, CSS & JavaScript.</p>
+    <a href="#contact" class="cta-btn">Let's Talk</a>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section glass">
+    <h2>About Me</h2>
+    <p>
+        I'm a passionate beginner web developer from India 🇮🇳.  
+        I love creating clean UI, learning daily and improving step by step.
+    </p>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section">
+    <h2>My Skills</h2>
+
+    <div class="skills-grid">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Responsive Design</div>
+    </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section glass">
+    <h2>Projects</h2>
+
+    <div class="projects">
+        <div class="project-card">
+            <h3>🐍 Snake Game</h3>
+            <p>Pure JavaScript game using keyboard controls.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>💼 Portfolio Website</h3>
+            <p>This modern responsive portfolio you are seeing now.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: alok@example.com</p>
+    <p>Learning & Growing Everyday 🚀</p>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    © 2025 Alok • Built with ❤️ & CSS
+</footer>
+
+<script>
+function toggleMenu() {
+    document.querySelector(".nav-links").classList.toggle("active");
+    document.querySelector(".menu-overlay").classList.toggle("active");
+    document.querySelector(".menu-toggle").classList.toggle("open");
+}
+</script>
+
+</body>
+</html>
